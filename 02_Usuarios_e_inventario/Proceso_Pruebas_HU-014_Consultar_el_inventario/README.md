@@ -1,30 +1,34 @@
-# Plantilla del proceso de pruebas · HU-XXX [Nombre de la historia]
+# Proceso de pruebas · HU-014 Consultar el inventario
 
 **Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
 
-> **Cómo usar esta plantilla:** copia la carpeta completa, renómbrala con el código y nombre de tu historia (p. ej., `Proceso_Pruebas_HU-014_Registrar_dispositivo`) y reemplaza los marcadores:
-> - `HU-XXX`, `RF-XXX`, `CA-HU-XXX-NN` → códigos oficiales de la historia.
-> - `MOD-FUN` → código de módulo y funcionalidad (ver [Nomenclatura](00_Nomenclatura.md)).
-> - `[texto entre corchetes]` → contenido que debes redactar.
-> - `___` → dato corto por completar.
-> Borra estas notas de ayuda (bloques `>`) cuando termines.
-
 | Control del banco | Valor |
 |---|---|
-| Proyecto | ___ |
-| Historia | HU-XXX [Nombre] · RF-XXX |
-| Versión del banco | ___ |
-| Versión del producto | ___ |
-| Responsable de elaboración | ___ |
-| Responsable de revisión | ___ |
-| Última actualización | __/__/____ |
-| Estado del artefacto | Borrador / Revisado / Aprobado / Obsoleto |
-| Estado de ejecución | No ejecutado / En ejecución / Ejecutado |
+| Proyecto | Device Systems · repositorio `System-devices-qa` · QA Grupo 4 |
+| Historia | HU-014 Consultar el inventario · RF-014 · [Issue #2](https://github.com/senavaleria/System-devices-qa/issues/2) |
+| Versión del banco | 1.0 |
+| Versión del producto | Por confirmar (no hay versión instalada) |
+| Responsable de elaboración | Valeria Usuga |
+| Responsable de revisión | Pendiente (Grupo 3) |
+| Última actualización | 28/11/2026 |
+| Estado del artefacto | Borrador |
+| Estado de ejecución | No ejecutado |
+
+## Resumen del banco
+
+| Elemento | Cantidad |
+|---|:-:|
+| Criterios de aceptación | 7 (CA-HU-014-01 a 07) |
+| Condiciones de calidad | 5 CC de 3 RNF (RNF-004, RNF-005, RNF-008) |
+| Escenarios | 15 |
+| Casos | 15 |
+| Scripts | 15 |
+| Preguntas al PO | 8 (PA-01 a PA-08) |
 
 ## Organización del directorio
 
 ```text
-Proceso_Pruebas_HU-XXX/
+Proceso_Pruebas_HU-014_Consultar_el_inventario/
 ├── README.md
 ├── 00_Flujo_metodologico.md
 ├── 00_Nomenclatura.md
@@ -37,8 +41,8 @@ Proceso_Pruebas_HU-XXX/
 │   ├── 2.1_Plan_de_pruebas.md
 │   ├── 2.2_Matriz_de_trazabilidad.md
 │   ├── 2.3_Datos_de_prueba.md  (+ .csv)
-│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · _Plantilla_Caso.md
-│   ├── 2.5_Scripts_de_prueba/    _Plantilla_Script.md
+│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · INV-CON-001 … 015
+│   ├── 2.5_Scripts_de_prueba/    SCR-INV-CON-001 … 015
 │   ├── 2.6_Ambiente_de_pruebas.md
 │   └── 2.7_Revision_por_pares.md
 ├── 03_Ejecucion/
@@ -54,11 +58,11 @@ Proceso_Pruebas_HU-XXX/
 
 | Artefacto | Formato | Ejemplo con tu historia |
 |---|---|---|
-| Escenario | `ESC-MOD-FUN-NNN` | ___ |
-| Caso | `MOD-FUN-NNN` | ___ |
-| Script | `SCR-MOD-FUN-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-MOD-FUN-NNN` | ___ |
+| Escenario | `ESC-MOD-FUN-NNN` | `ESC-INV-CON-001` |
+| Caso | `MOD-FUN-NNN` | `INV-CON-001` |
+| Script | `SCR-MOD-FUN-NNN` | `SCR-INV-CON-001` |
+| Dato | `D-NNN[A-D]` | `D-003A` |
+| Incidencia | `INC-MOD-FUN-NNN` | `INC-INV-CON-001` (si llega a haber una) |
 
 ## Estado de los artefactos
 
