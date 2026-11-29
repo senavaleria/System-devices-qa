@@ -1,2 +1,23 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+id_dato,caso,texto_busqueda,tipo,marca,disponibilidad,servicio,particion,resultado_esperado
+D-001,INV-CON-001,,,,,Activo,Sin sesión · sin condiciones,"Los 9 equipos, con su disponibilidad"
+D-002,INV-CON-002,faro,,,,Activo,Coincide en nombre · minúsculas,EQ-06
+D-003A,INV-CON-003,tecno,,,,Activo,Coincide en marca · minúsculas,"EQ-07, EQ-08, EQ-09"
+D-003B,INV-CON-003,TeCnO,,,,Activo,Coincide en marca · mayúsculas mixtas,"EQ-07, EQ-08, EQ-09"
+D-004,INV-CON-004,vs24,,,,Activo,Coincide en serie · minúsculas contra serie en mayúsculas,EQ-08
+D-005A,INV-CON-005,atlas,Portátil,Lumexa,Disponible,Activo,Tabla de decisión R1–R5 · Disponible,Solo EQ-01
+D-005B,INV-CON-005,atlas,Portátil,Lumexa,No disponible,Activo,Filtro de disponibilidad · No disponible,Solo EQ-02
+D-006,INV-CON-006,proyector (escritura continua),,,,Activo,Una consulta al terminar,EQ-06 · 1 consulta registrada
+D-007,INV-CON-007,zafiro,,,,Activo,Sin coincidencias,Ninguno · aviso de «sin coincidencias»
+D-008A,INV-CON-008,monitor,,,,Caído (F1),Fallo sin conexión,Ninguno como resultado de `monitor` · mensaje de error con opción de reintentar
+D-008B,INV-CON-008,monitor (Reintentar),,,,Activo,Recuperación al pulsar Reintentar,EQ-08
+D-009,INV-CON-009,atlas,Portátil,,Disponible,Activo,Recargar,"EQ-01, EQ-04"
+D-010,INV-CON-010,tecno,,,Disponible,Activo,Abrir el enlace,"EQ-08, EQ-09"
+D-011,INV-CON-011,port,,Kervalt,,Activo,Atrás (pasando por inicio de sesión),EQ-04
+D-012,INV-CON-012,atlas,Portátil,Lumexa,Disponible,Activo,Solo teclado,Solo EQ-01
+D-013A,INV-CON-013,faro,,,,Activo,Lector · carga y resultados,EQ-06 · se anuncian la carga y el resultado
+D-013B,INV-CON-013,zafiro,,,,Activo,Lector · sin coincidencias,Ninguno · se anuncia «sin coincidencias»
+D-013C,INV-CON-013,monitor,,,,Caído (F1),Lector · error,Ninguno · se anuncia el error
+D-014A,INV-CON-014,atlas,Portátil,Lumexa,Disponible,Activo,Computador 1366 × 768,"Solo EQ-01, legible y usable"
+D-014B,INV-CON-014,atlas,Portátil,Lumexa,Disponible,Activo,Móvil 390 × 844,"Solo EQ-01, legible y usable"
+D-015A,INV-CON-015,monitor (Reintentar),,,,Activo,Respuesta de éxito,"EQ-08 · respuesta con identificador, versión y tiempo"
+D-015B,INV-CON-015,monitor,,,,Responde con error (F2),Respuesta de error,Ninguno · aviso de error con identificador

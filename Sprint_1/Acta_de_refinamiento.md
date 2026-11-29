@@ -23,6 +23,7 @@
 | PA-05 | La búsqueda no distingue mayúsculas. ¿Tampoco distingue tildes (por ejemplo «cámara» y «camara»)? | Solo se prueba mayúsculas/minúsculas; las tildes quedan fuera hasta que el PO responda. | CA-HU-014-02 | Pendiente | — |
 | PA-06 | En «Dependencias» la ficha nombra RNF-005, pero en «Condiciones de calidad» aplica RNF-004, RNF-005 y RNF-008. ¿Se prueban los tres? | Sí, se prueban los tres que aparecen en «Condiciones de calidad». | Escenarios de calidad | Pendiente | — |
 | PA-07 | Si el texto de búsqueda queda vacío, ¿se muestran de nuevo todos los equipos que cumplen los filtros? | Fuera de alcance hasta la respuesta; no se diseña caso. | — | Pendiente | — |
+| PA-08 | ¿Qué pasa con las tarjetas que había en pantalla cuando falla la consulta? | Solo se verifica que ninguna tarjeta se presenta como resultado de la búsqueda que falló. | CA-HU-014-06 | Pendiente | — |
 
 ---
 

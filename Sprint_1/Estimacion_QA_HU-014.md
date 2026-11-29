@@ -14,7 +14,7 @@
 |---|---|:-:|:-:|
 | Análisis, criterios, técnicas y escenarios (1.1–1.4) | Fijo | 2 | Sí |
 | Plan y matriz de trazabilidad (2.1–2.2) | Fijo | 2 | Sí |
-| Datos de prueba (2.3) | Inventario ficticio de 8 equipos + estado inicial | 1 | Sí |
+| Datos de prueba (2.3) | Inventario ficticio de 9 equipos + estado inicial | 1 | Sí |
 | Casos y scripts (2.4–2.5) | 15 casos × 0,5 h | 7,5 | Sí |
 | Ambiente (2.6) | Fijo | 0,5 | Sí |
 | Atender revisión por pares (2.7) | Fijo | 1 | Sí |

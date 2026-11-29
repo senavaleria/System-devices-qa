@@ -41,10 +41,10 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 
 | Elemento | Valor |
 |---|---|
-| Módulo (`MOD`) | ___ — [nombre del módulo] |
-| Funcionalidad (`FUN`) | ___ — [verbo principal de la historia] |
-| Prefijo resultante | `___-___` |
-| ¿Se verificó que la combinación no existe? | ☐ Sí |
+| Módulo (`MOD`) | `INV` — Inventario (módulo 02 Usuarios e inventario) |
+| Funcionalidad (`FUN`) | `CON` — Consultar |
+| Prefijo resultante | `INV-CON` |
+| ¿Se verificó que la combinación no existe? | ☑ Sí. Las demás HU del Grupo 4 usan `INV-REG` (HU-015), `INV-EDI` (HU-016), `INV-ELI` (HU-017) e `INV-HIS` (HU-023) |
 
 ## 5. Estados
 
