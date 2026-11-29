@@ -11,7 +11,7 @@ Repositorio de diseño de pruebas por historia de usuario del proyecto **Device 
 | Equipo | Grupo 4 · Inventario e historial de dispositivos |
 | Grupo revisor de nuestras HU | Grupo 3 |
 | Grupo que revisamos | Grupo 5 |
-| GitHub Project | Pendiente |
+| GitHub Project | [Grupo 4 · QA Sprint 1](https://github.com/users/senavaleria/projects/4) |
 
 > ⚠️ Solo se usan **datos y cuentas ficticias**. No se publican el Excel, identificaciones, notas, credenciales ni datos reales.
 
@@ -19,11 +19,11 @@ Repositorio de diseño de pruebas por historia de usuario del proyecto **Device 
 
 | HU | Nombre | Módulo de origen | Responsable | Revisor (Grupo 3) | Carpeta | Issue |
 |---|---|---|---|---|---|---|
-| HU-014 | Consultar el inventario | 02 · Usuarios e inventario | Valeria Usuga | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-014_Consultar_el_inventario/) | Pendiente |
-| HU-015 | Registrar dispositivos | 02 · Usuarios e inventario | Juan David Bastidas | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-015_Registrar_dispositivos/) | Pendiente |
-| HU-016 | Editar dispositivos | 02 · Usuarios e inventario | Yhojan Caro | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-016_Editar_dispositivos/) | Pendiente |
-| HU-017 | Eliminar dispositivos sin historial | 02 · Usuarios e inventario | Yhojan Caro | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-017_Eliminar_dispositivos_sin_historial/) | Pendiente |
-| HU-023 | Consultar el historial de un dispositivo | 02 · Usuarios e inventario | Mariana Suarez | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-023_Consultar_el_historial_de_un_dispositivo/) | Pendiente |
+| HU-014 | Consultar el inventario | 02 · Usuarios e inventario | Valeria Usuga | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-014_Consultar_el_inventario/) | [#2](https://github.com/senavaleria/System-devices-qa/issues/2) |
+| HU-015 | Registrar dispositivos | 02 · Usuarios e inventario | Juan David Bastidas | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-015_Registrar_dispositivos/) | [#3](https://github.com/senavaleria/System-devices-qa/issues/3) |
+| HU-016 | Editar dispositivos | 02 · Usuarios e inventario | Yhojan Caro | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-016_Editar_dispositivos/) | [#4](https://github.com/senavaleria/System-devices-qa/issues/4) |
+| HU-017 | Eliminar dispositivos sin historial | 02 · Usuarios e inventario | Yhojan Caro | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-017_Eliminar_dispositivos_sin_historial/) | [#5](https://github.com/senavaleria/System-devices-qa/issues/5) |
+| HU-023 | Consultar el historial de un dispositivo | 02 · Usuarios e inventario | Mariana Suarez | Pendiente | [Abrir](02_Usuarios_e_inventario/Proceso_Pruebas_HU-023_Consultar_el_historial_de_un_dispositivo/) | [#6](https://github.com/senavaleria/System-devices-qa/issues/6) |
 
 ## Organización y Sprint
 
