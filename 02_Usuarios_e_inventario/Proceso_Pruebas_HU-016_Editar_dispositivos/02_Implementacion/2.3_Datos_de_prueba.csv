@@ -1,2 +1,29 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+id_dato,caso,dispositivo,nombre,numero_serie,tipo,marca,sesion_canal,particion,resultado_esperado
+D-001,INV-EDI-001,DEV-01,Portátil Lenovo ThinkPad E14 Gen 2,,,,Soporte · web,Válido,Aceptado
+D-002,INV-EDI-002,DEV-03,,,monitor,(vacío),Administrador · web,Válido (marca opcional),Aceptado
+D-003,INV-EDI-003,DEV-04,Cámara Sony ZV-E10,SNY-ZVE-0004,cámara,Sony,Soporte · web,Consulta,Formulario precargado
+D-004,INV-EDI-004,DEV-02,,EPS-X41-0099,,,Soporte · web,Válido (serie libre),Aceptado
+D-005,INV-EDI-005,DEV-04,Cámara Sony ZV-E10 kit,SNY-ZVE-0004 (sin cambio),,,Soporte · web,Límite (serie propia),Aceptado
+D-006,INV-EDI-006,DEV-05,,LNV-E14-0001,,,Soporte · web,Inválido (serie de otro),Rechazado
+D-007A,INV-EDI-007,DEV-05,,,,,"Soporte · web, sin cambios",Inválido (vacía),No se presenta como guardado
+D-007B,INV-EDI-007,DEV-05,,,,,"Soporte · servicio, sin campos",Inválido (vacía),Rechazado
+D-008A,INV-EDI-008,DEV-06,(vacío),,,,Soporte · web,Inválido (nombre vacío),Rechazado
+D-008B,INV-EDI-008,DEV-06,   ,,,,Soporte · web,Inválido (solo espacios),Rechazado
+D-008C,INV-EDI-008,DEV-06,,(vacío),,,Soporte · web,Inválido (serie vacía),Rechazado
+D-009A,INV-EDI-009,DEV-06,,,(lista de opciones),,Soporte · web,Consulta,Solo 6 tipos
+D-009B,INV-EDI-009,DEV-06,,,impresora,,Soporte · servicio,Inválido (tipo),Rechazado
+D-010,INV-EDI-010,DEV-07,Portátil Acer Aspire 5 cambio sin guardar,,,,Soporte · web,Cambio sin guardar,Advertencia; no se guarda
+D-011,INV-EDI-011,Inexistente (V-04),Equipo fantasma,FAN-000-9999,portátil,,Soporte · servicio,Inválido (no existe),Rechazado
+D-012,INV-EDI-012,DEV-07,Cambio no autorizado,,,,Usuario · servicio,Inválido (rol),Rechazado
+D-013A,INV-EDI-013,DEV-07,Sin sesión,,,,Sin credenciales · servicio,Inválido (sin sesión),Rechazado
+D-013B,INV-EDI-013,DEV-07,Sin sesión,,,,Credencial alterada (V-05) · servicio,Inválido (sesión),Rechazado
+D-014A,INV-EDI-014,DEV-08,Tableta Apple iPad 9 64 GB,,,,Soporte · web,Válido,Aceptado y persiste
+D-014B,INV-EDI-014,DEV-09,,APL-IPD-0008,,,Soporte · web,Inválido (serie de otro),Rechazado y persiste
+D-015A,INV-EDI-015,DEV-09,(vacío),,,,Soporte · teclado,Inválido,Error visible junto al campo
+D-015B,INV-EDI-015,DEV-09,Proyector ViewSonic PA503S sala 2,,,,Soporte · teclado,Válido,Aceptado
+D-016A,INV-EDI-016,DEV-08,,(vacío),,,Soporte · lector,Inválido,Error anunciado
+D-016B,INV-EDI-016,DEV-08,,APL-IPD-0008,,Apple Inc.,Soporte · lector,Válido,Guardado anunciado
+D-017A,INV-EDI-017,DEV-07,,LNV-E14-0001,,,Soporte · móvil,Inválido (serie de otro),Error legible
+D-017B,INV-EDI-017,DEV-07,,,,Acer Inc.,Soporte · móvil,Válido,Aceptado
+D-018A,INV-EDI-018,DEV-04,,,,Sony Corp.,Soporte · web + Red,Válido,Aceptado; respuesta con identificador
+D-018B,INV-EDI-018,DEV-04,,LNV-E14-0001,,,Soporte · web + Red,Inválido (serie de otro),Rechazado; respuesta con identificador
