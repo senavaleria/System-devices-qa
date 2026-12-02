@@ -43,7 +43,12 @@
 
 | ID | Pregunta para el PO | Interpretación provisional | CA afectados | Respuesta del PO | Cambio en escenarios |
 |---|---|---|---|---|---|
-| PA-01 | | | | | |
+| PA-01 | ¿Qué debe pasar si se elimina un dispositivo inexistente o ya eliminado (por ejemplo, desde otra sesión)? | La ficha no tiene un CA para esto. Queda fuera de alcance; se registra si se observa. | — | Pendiente | — |
+| PA-02 | ¿La opción Eliminar se oculta a soporte y usuario, o se muestra y el servicio rechaza? | Se registra lo que se observe en la interfaz. La prueba decisiva es la solicitud directa al servicio (RNF-002). | CA-HU-017-05 | Pendiente | — |
+| PA-03 | ¿Hay un texto definido para la explicación de la restricción? | No se fija un texto. Basta con que diga que el equipo tiene préstamos o historial asociados. | CA-HU-017-03, CA-HU-017-04 | Pendiente | — |
+| PA-04 | ¿La eliminación es definitiva o se marca el registro como retirado? | Se verifica lo observable: el equipo deja de aparecer en el inventario y no vuelve tras el reinicio. | CA-HU-017-01, RNF-003 | Pendiente | — |
+| PA-05 | ¿Qué control recibe el foco al abrir el diálogo (Cancelar o Confirmar)? | Se acepta cualquier control dentro del diálogo; se recomienda Cancelar. | CA-HU-017-06 | Pendiente | — |
+| PA-06 | ¿Tocar fuera del diálogo lo cierra como cancelación? | La ficha no lo define. Si ocurre, no debe eliminar; se anota como observación. | CA-HU-017-02 | Pendiente | — |
 
 ## HU-023 Consultar el historial de un dispositivo · Mariana Suarez
 
