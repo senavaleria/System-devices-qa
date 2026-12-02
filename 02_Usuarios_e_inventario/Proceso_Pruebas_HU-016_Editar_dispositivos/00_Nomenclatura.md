@@ -37,14 +37,42 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 | C | Corrida de ejecución | `C-NNN` | Cada ejecución o reprueba es una corrida nueva |
 | INC | Incidencia | `INC-MOD-FUN-NNN` | Consecutivo propio |
 
-## 4. Códigos de esta historia (completar)
+## 4. Códigos de módulo y funcionalidad
+
+Se usan los códigos oficiales del ejemplo de Device Systems (HU-001).
+
+### Módulos de Device Systems
+
+| Código | Módulo | Historias |
+|---|---|---|
+| `ACC` | Acceso y sesión | HU-001 a HU-009 |
+| `USR` | Usuarios | HU-010 a HU-013 |
+| `INV` | Inventario de dispositivos | HU-014 a HU-017 |
+| `PRE` | Préstamos | HU-018 a HU-024 |
+| `EXP` | Experiencia de uso | HU-025 a HU-029 |
+
+### Funcionalidades frecuentes
+
+| Código | Acción | Ejemplo de uso |
+|---|---|---|
+| `REG` | Registrar | `ACC-REG` registrar una cuenta |
+| `ING` | Iniciar sesión (ingresar) | `ACC-ING` |
+| `CONS` | Consultar | `INV-CONS` consultar el inventario |
+| `CRE` | Crear | `USR-CRE` |
+| `ACT` | Actualizar | `INV-ACT` (catálogo del ejemplo) |
+| `EDI` | Editar | `INV-EDI` (esta historia) |
+| `ELI` | Eliminar | `INV-ELI` |
+| `DEV` | Registrar devolución | `PRE-DEV` |
+
+
+### Códigos de esta historia
 
 | Elemento | Valor |
 |---|---|
-| Módulo (`MOD`) | ___ — [nombre del módulo] |
-| Funcionalidad (`FUN`) | ___ — [verbo principal de la historia] |
-| Prefijo resultante | `___-___` |
-| ¿Se verificó que la combinación no existe? | ☐ Sí |
+| Módulo (`MOD`) | INV — Inventario de dispositivos |
+| Funcionalidad (`FUN`) | EDI — Editar (verbo principal de la narrativa: «quiero **editar** los datos de un dispositivo») |
+| Prefijo resultante | `INV-EDI` |
+| ¿Se verificó que la combinación no existe? | ☑ Sí (prefijo asignado al equipo en `GUIA_EQUIPO.md`; ninguna otra HU del Grupo 4 lo usa) |
 
 ## 5. Estados
 
@@ -65,8 +93,8 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 
 | Patrón | Ejemplo |
 |---|---|
-| `<código>.md` por caso o script | `MOD-FUN-001.md`, `SCR-MOD-FUN-001.md` |
-| Evidencia | `C-<corrida>_<caso>_paso<N>.png` |
+| `<código>.md` por caso o script | `INV-EDI-001.md`, `SCR-INV-EDI-001.md` |
+| Evidencia | `C-<corrida>_<caso>_paso<N>.png` (p. ej., `C-001_INV-EDI-001_paso6.png`) |
 
 ## 8. Reglas de estabilidad
 
