@@ -20,7 +20,7 @@ Si una HU no cumple, queda **pendiente** con la decisión que necesita.
 
 | HU | ¿Cumple DoR? | Falta |
 |---|:-:|---|
-| HU-014 | ☐ | Respuestas del PO a las preguntas del acta |
+| HU-014 | ☑ | Dudas delimitadas en el acta (PA-01 a PA-08, con interpretación provisional) |
 | HU-015 | ☐ | ___ |
 | HU-016 | ☐ | ___ |
 | HU-017 | ☐ | ___ |

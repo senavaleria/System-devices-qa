@@ -6,12 +6,12 @@
 |---|---|
 | Proyecto | Device Systems · repositorio `System-devices-qa` · QA Grupo 4 |
 | Historia | HU-014 Consultar el inventario · RF-014 · [Issue #2](https://github.com/senavaleria/System-devices-qa/issues/2) |
-| Versión del banco | 1.0 |
+| Versión del banco | 1.1 |
 | Versión del producto | Por confirmar (no hay versión instalada) |
 | Responsable de elaboración | Valeria Usuga |
-| Responsable de revisión | Pendiente (Grupo 3) |
-| Última actualización | 28/11/2026 |
-| Estado del artefacto | Borrador |
+| Responsable de revisión | Mariana Uribe Muñoz (Grupo 3) · [2.7](02_Implementacion/2.7_Revision_por_pares.md) |
+| Última actualización | 03/12/2026 |
+| Estado del artefacto | Revisado |
 | Estado de ejecución | No ejecutado |
 
 ## Resumen del banco

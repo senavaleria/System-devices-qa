@@ -32,7 +32,7 @@ Ejecución → resultado real → incidencia → reprueba → informe → mejora
 | Paso | Pregunta de control | ¿Cumple? | Acción si no cumple |
 |---|---|:-:|---|
 | Preparación → Implementación | ¿Cada criterio tiene condiciones observables y las dudas están resueltas o registradas? | ☑ | Las 8 PA están registradas con interpretación provisional |
-| Implementación → Ejecución | ¿Cada escenario tiene caso, script y datos, y la revisión por pares está cerrada? | ☐ | Caso, script y datos: sí (15/15). Falta la revisión del Grupo 3 (2.7) |
+| Implementación → Ejecución | ¿Cada escenario tiene caso, script y datos, y la revisión por pares está cerrada? | ☑ | Caso, script y datos: sí (15/15). Revisión del Grupo 3 cerrada en 2.7 (issue #20) |
 | Ejecución → Evaluación | ¿Todos los casos tienen un estado (Pasó, Falló, Bloqueado, No ejecutado)? | ☐ | Todos en «No ejecutado»: no hay versión instalada |
 | Evaluación → Cierre | ¿Las incidencias que impiden cumplir un criterio están verificadas y cerradas? | ☐ | No aplica hasta que haya ejecución |
 

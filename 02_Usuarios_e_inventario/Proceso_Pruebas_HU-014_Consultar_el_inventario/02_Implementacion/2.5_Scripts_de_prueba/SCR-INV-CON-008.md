@@ -2,7 +2,7 @@
 
 [Índice de casos](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso asociado](../2.4_Casos_de_prueba/INV-CON-008.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
 
-**Estado del artefacto:** Borrador para revisión por pares
+**Estado del artefacto:** Revisado (v1.1)
 
 | Elemento | Contenido |
 |---|---|
@@ -23,9 +23,12 @@
 | 6 | Verificación | Revisar que el error no se presenta como consulta sin equipos. | No aparece el aviso de «sin coincidencias» ni tarjetas simuladas. |
 | 7 | Verificación | Revisar las tarjetas que haya en pantalla (PA-08: aún no se define qué pasa con las anteriores). | Ninguna tarjeta se presenta como resultado de la búsqueda `monitor`. |
 | 8 | Verificación | Buscar la opción de reintentar. | Hay una opción para reintentar. |
-| 9 | Paso | Restablecer el servicio de consulta. | El servicio queda activo. |
-| 10 | Paso | Pulsar **Reintentar**. | El sistema vuelve a consultar. |
-| 11 | Verificación | Revisar el listado. | Aparece EQ-08 «Monitor Vista 24»; el mensaje de error desaparece. |
+| 9 | Verificación | Revisar el aviso de error. | No muestra un identificador de atención, porque la solicitud no tuvo respuesta del servicio (HU-029, RNF-008: no se inventa). |
+| 10 | Paso | Pulsar **Reintentar** con el servicio **aún caído**. | El sistema vuelve a consultar. |
+| 11 | Verificación | Revisar el resultado del reintento. | Vuelve a aparecer el mensaje de error con la opción de reintentar; no aparece el aviso de «sin coincidencias» ni tarjetas como resultado de `monitor` (CA-HU-014-06, HU-029 CA-05). |
+| 12 | Paso | Restablecer el servicio de consulta. | El servicio queda activo. |
+| 13 | Paso | Pulsar **Reintentar**. | El sistema vuelve a consultar. |
+| 14 | Verificación | Revisar el listado. | Aparece EQ-08 «Monitor Vista 24»; el mensaje de error desaparece. |
 
 **Estado final esperado:** Servicio activo; inventario sin cambios.
 
