@@ -10,7 +10,7 @@
 | Versión del producto | Pendiente de confirmar |
 | Responsable de elaboración | Mariana Suárez |
 | Responsable de revisión | Pendiente de asignación (Grupo 3) |
-| Última actualización | 02/12/2026 |
+| Última actualización | 03/12/2026 |
 | Estado del artefacto | Borrador |
 | Estado de ejecución | No ejecutado |
 
