@@ -2,7 +2,7 @@
 
 [Índice de casos](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso asociado](../2.4_Casos_de_prueba/INV-HIS-006.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
 
-**Estado del artefacto:** Borrador · **Estado de ejecución:** No ejecutado
+**Versión:** 1.1 · **Estado del artefacto:** Revisado · **Revisor:** Ismael Mira Correa · **Fecha de revisión:** 03/12/2026 · **Estado de ejecución:** No ejecutado
 
 | Elemento | Contenido |
 |---|---|

@@ -2,7 +2,7 @@
 
 [Índice de casos](00_Indice_de_casos.md) · [Matriz de trazabilidad](../2.2_Matriz_de_trazabilidad.md) · [Script asociado](../2.5_Scripts_de_prueba/SCR-INV-HIS-007.md)
 
-**Estado del artefacto:** Borrador · **Estado de ejecución:** No ejecutado
+**Versión:** 1.1 · **Estado del artefacto:** Revisado · **Revisor:** Ismael Mira Correa · **Fecha de revisión:** 03/12/2026 · **Estado de ejecución:** No ejecutado
 
 | Elemento | Contenido |
 |---|---|
