@@ -17,11 +17,13 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 |--:|---|---|---|
 | 1 | Paso | Seleccionar Editar en la tarjeta de DEV-05. | Se abre el formulario con la serie `SMS-S24-0005`. |
 | 2 | Paso | Reemplazar el Número de serie por el valor de D-006. | El campo muestra `LNV-E14-0001`. |
-| 3 | Paso | Seleccionar Guardar. | El formulario se procesa. |
+| 3 | Paso | Seleccionar Guardar. | El formulario sigue abierto. |
 | 4 | Verificación | Revisar el formulario. | Se muestra un error junto al campo Número de serie que identifica la serie como ya utilizada; no se informa guardado. |
-| 5 | Paso | Salir del formulario sin guardar, confirmando la salida si aparece la advertencia de cambios sin guardar, y recargar Inventario. | Se muestra el inventario. |
-| 6 | Verificación | Revisar DEV-05 y DEV-01. | DEV-05 con serie `SMS-S24-0005`; DEV-01 con serie `LNV-E14-0001`. |
-| 7 | Verificación | Buscar `LNV-E14-0001`. | Aparece un solo dispositivo (DEV-01). |
+| 5 | Paso | Seleccionar Inventario en el menú. | Se abre el inventario o aparece la advertencia de cambios sin guardar. |
+| 6 | Paso | Si apareció la advertencia, confirmar la salida. | Se abre el inventario. |
+| 7 | Paso | Recargar Inventario. | Se muestra el inventario. |
+| 8 | Verificación | Revisar DEV-05 y DEV-01. | DEV-05 con serie `SMS-S24-0005`; DEV-01 con serie `LNV-E14-0001`. |
+| 9 | Verificación | Buscar `LNV-E14-0001`. | Aparece un solo dispositivo (DEV-01). |
 
 **Estado final esperado:** Inventario sin cambios.
 
