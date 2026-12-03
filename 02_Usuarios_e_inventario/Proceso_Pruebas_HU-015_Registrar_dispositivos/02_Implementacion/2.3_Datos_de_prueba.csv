@@ -1,2 +1,20 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+id_dato,caso,base,sesion,canal,nombre,serie,tipo,marca,particion,resultado_esperado
+D-001,INV-REG-001,B0,S15,Interfaz,Aula 001,QA15001,Portátil,NubiaQA,Válido,Alta disponible de tipo portátil. Dos equipos y cero préstamos.
+D-002,INV-REG-002,B0,A15,Interfaz,Aula 002,QA15002,Tableta,∅,Válido,Alta disponible de tipo tableta sin marca. Dos equipos y cero préstamos.
+D-003,INV-REG-003,B0,S15,Interfaz,Aula 003,QA15003,Proyector,NubiaQA,Válido,Alta disponible de tipo proyector. Dos equipos y cero préstamos.
+D-004,INV-REG-004,B0,S15,Interfaz,Aula 004,QA15004,Cámara,NubiaQA,Válido,Alta disponible de tipo cámara. Dos equipos y cero préstamos.
+D-005,INV-REG-005,B0,S15,Interfaz,Aula 005,QA15005,Enrutador,NubiaQA,Válido,Alta disponible de tipo enrutador. Dos equipos y cero préstamos.
+D-006,INV-REG-006,B0,S15,Interfaz,Aula 006,QA15006,Monitor,NubiaQA,Válido,Alta disponible de tipo monitor. Dos equipos y cero préstamos.
+D-007,INV-REG-007,B0,S15,Interfaz,Aula 007,QA15000,Portátil,NubiaQA,Entrada inválida,Se informa el duplicado. QA15000 conserva sus datos. B0 intacto.
+D-008,INV-REG-008,B0,S15,Interfaz,∅,QA15008,Portátil,NubiaQA,Entrada inválida,Se identifica la falta de nombre. B0 intacto.
+D-009,INV-REG-009,B0,S15,Interfaz,Aula 009,∅,Portátil,NubiaQA,Entrada inválida,Se identifica la falta de serie. B0 intacto.
+D-010,INV-REG-010,B0,S15,Interfaz,Aula 010,QA15010,∅,NubiaQA,Entrada inválida,Se identifica la falta de tipo. B0 intacto.
+D-011,INV-REG-011,B0,S15,Servicio,Aula 011,QA15011,Impresora,NubiaQA,Entrada inválida,El servicio rechaza el tipo Impresora. B0 intacto.
+D-012,INV-REG-012,B0,U15,Interfaz,Aula 012,QA15012,Portátil,NubiaQA,Acceso restringido,El perfil no puede completar el alta en Inventario. B0 intacto.
+D-013,INV-REG-013,B0,U15,Servicio,Aula 013,QA15013,Portátil,NubiaQA,Acceso restringido,El servicio deniega el registro al perfil U15. B0 intacto.
+D-014,INV-REG-014,B0,Sin sesión,Servicio,Aula 014,QA15014,Portátil,NubiaQA,Acceso restringido,El servicio deniega el registro sin sesión. B0 intacto.
+D-015,INV-REG-015,B0,S15,Interfaz y reinicio,Aula 015,QA15015,Portátil,NubiaQA,Válido,El equipo sigue disponible con los mismos datos después del reinicio. Dos equipos y cero préstamos.
+D-016,INV-REG-016,B0,S15,Teclado,Aula 016,QA15016,Portátil,NubiaQA,Válido,Se completa el alta sin ratón. Cada control tiene nombre y foco visibles. Dos equipos y cero préstamos.
+D-017,INV-REG-017,B0,S15,Teclado y lector,∅,QA15017,Portátil,NubiaQA,Entrada inválida,El error identifica el nombre en texto y es perceptible con lector de pantalla. B0 intacto.
+D-018,INV-REG-018,B0,S15,1366 × 768,Aula 018,QA15018,Portátil,NubiaQA,Válido,"Campos, acción y confirmación se leen y usan en computador. Dos equipos y cero préstamos."
+D-019,INV-REG-019,B0,S15,390 × 844,Aula 019,QA15019,Portátil,NubiaQA,Válido,"Campos, acción y confirmación se leen y usan en móvil. Dos equipos y cero préstamos."
