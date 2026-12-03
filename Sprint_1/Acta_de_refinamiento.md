@@ -37,7 +37,12 @@
 
 | ID | Pregunta para el PO | Interpretación provisional | CA afectados | Respuesta del PO | Cambio en escenarios |
 |---|---|---|---|---|---|
-| PA-01 | | | | | |
+| PA-01 | La ficha no define longitud máxima ni caracteres admitidos para nombre, serie y marca. ¿Cuáles son? | Solo se prueba lo que dice la ficha: obligatorio, no vacío y no compuesto solo por espacios. No se prueban longitudes. | CA-HU-016-05 | Pendiente | — |
+| PA-02 | ¿Guardar un cambio que conserva la serie del mismo equipo es válido? | Sí. La serie solo es duplicada si la usa otro dispositivo (CA-HU-016-03 dice «otro equipo»). | CA-HU-016-03 | Pendiente | — |
+| PA-03 | ¿La comparación de series distingue mayúsculas, minúsculas y espacios al inicio o al final? | Se prueba solo la igualdad exacta. Las variaciones quedan fuera de alcance hasta la respuesta. | CA-HU-016-03 | Pendiente | — |
+| PA-04 | En la web, ¿«actualización vacía» significa que Guardar queda deshabilitado sin cambios, o que se envía y se rechaza con un aviso? | Se acepta cualquiera de las dos, siempre que no se presente como guardado. En el servicio, la solicitud sin campos debe rechazarse con un aviso. | CA-HU-016-04 | Pendiente | — |
+| PA-05 | ¿Qué salidas deben advertir: el menú, el botón Atrás del navegador, recargar o cerrar la pestaña? | Es obligatoria la advertencia al navegar por el menú de la aplicación. Atrás, recargar y cerrar se anotan como observación. | CA-HU-016-06 | Pendiente | — |
+| PA-06 | ¿Se puede editar un equipo que tiene un préstamo activo (por ejemplo, cambiarle la serie)? | La ficha no lo restringe. Queda fuera de alcance de este banco. | — | Pendiente | — |
 
 ## HU-017 Eliminar dispositivos sin historial · Yhojan Caro
 
