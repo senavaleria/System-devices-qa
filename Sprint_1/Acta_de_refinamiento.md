@@ -31,7 +31,10 @@
 
 | ID | Pregunta para el PO | Interpretación provisional | CA afectados | Respuesta del PO | Cambio en escenarios |
 |---|---|---|---|---|---|
-| PA-01 | | | | | |
+| PA-01 | ¿Qué formatos y longitudes se admiten y cómo se tratan los campos con solo espacios? | Probar obligatorios vacíos y tipo fuera de catálogo. Los demás límites quedan sujetos a aclaración. | CA-HU-015-05 | Pendiente | Por determinar (INV-REG 008–011, 017) |
+| PA-02 | ¿Se normalizan las mayúsculas y los espacios al comparar series? | Probar coincidencia exacta con QA15000. | CA-HU-015-04 | Pendiente | Por determinar (INV-REG 007) |
+| PA-03 | ¿Cuál es el contrato de registro y qué señales distinguen los rechazos de tipo, permiso y sesión? | Usar la operación documentada por desarrollo. Si falta el contrato, registrar el bloqueo de los casos de servicio. | CA-HU-015-03, CA-HU-015-05, CA-HU-015-06 | Pendiente | Por determinar (INV-REG 011, 013–014) |
+| PA-04 | ¿Cómo se presenta y almacena una marca omitida? | Comprobar que el equipo no tenga una marca asignada, sin exigir una representación específica. | CA-HU-015-02 | Pendiente | Por determinar (INV-REG 002) |
 
 ## HU-016 Editar dispositivos · Yhojan Caro
 
