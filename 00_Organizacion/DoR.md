@@ -1,6 +1,6 @@
 # Definition of Ready (DoR) · Grupo 4
 
-> **BORRADOR – pendiente de validación del equipo.**
+> **Versión 1.0 · acordada por el Grupo 4 · 03/12/2026.**
 > Basado en la guía de la actividad (Fase 2) y en la plantilla de la guía de equipos de QA (Tema 7).
 
 Una HU puede entrar al Sprint cuando cumple:
@@ -21,7 +21,7 @@ Si una HU no cumple, queda **pendiente** con la decisión que necesita.
 | HU | ¿Cumple DoR? | Falta |
 |---|:-:|---|
 | HU-014 | ☑ | Dudas delimitadas en el acta (PA-01 a PA-08, con interpretación provisional) |
-| HU-015 | ☐ | ___ |
-| HU-016 | ☐ | ___ |
-| HU-017 | ☐ | ___ |
-| HU-023 | ☐ | ___ |
+| HU-015 | ☑ | Dudas delimitadas en el acta (PA-01 a PA-04, con interpretación provisional) |
+| HU-016 | ☑ | Dudas delimitadas en el acta (PA-01 a PA-06, con interpretación provisional) |
+| HU-017 | ☑ | Dudas delimitadas en el acta, con interpretación provisional |
+| HU-023 | ☑ | Dudas delimitadas en el acta, con interpretación provisional |

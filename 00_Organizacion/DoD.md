@@ -1,6 +1,6 @@
 # Definition of Done (DoD) del diseño · Grupo 4
 
-> **BORRADOR – pendiente de validación del equipo.**
+> **Versión 1.0 · acordada por el Grupo 4 · 03/12/2026.**
 > Basado en la guía de la actividad (Fase 2): «cobertura trazable, scripts reproducibles, revisión ajena resuelta, archivos integrados y enlaces accesibles».
 
 ## DoD del diseño de una HU (este Sprint)
