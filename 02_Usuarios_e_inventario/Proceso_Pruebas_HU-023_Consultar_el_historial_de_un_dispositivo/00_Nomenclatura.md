@@ -37,14 +37,14 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 | C | Corrida de ejecución | `C-NNN` | Cada ejecución o reprueba es una corrida nueva |
 | INC | Incidencia | `INC-MOD-FUN-NNN` | Consecutivo propio |
 
-## 4. Códigos de esta historia (completar)
+## 4. Códigos de esta historia
 
 | Elemento | Valor |
 |---|---|
-| Módulo (`MOD`) | ___ — [nombre del módulo] |
-| Funcionalidad (`FUN`) | ___ — [verbo principal de la historia] |
-| Prefijo resultante | `___-___` |
-| ¿Se verificó que la combinación no existe? | ☐ Sí |
+| Módulo (`MOD`) | INV — Inventario |
+| Funcionalidad (`FUN`) | HIS — Consultar historial de un dispositivo |
+| Prefijo resultante | `INV-HIS` |
+| ¿Se verificó que la combinación no existe? | ☑ Sí |
 
 ## 5. Estados
 
