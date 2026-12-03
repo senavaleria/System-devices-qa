@@ -2,7 +2,7 @@
 
 [Índice de casos](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso asociado](../2.4_Casos_de_prueba/INV-CON-005.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
 
-**Estado del artefacto:** Borrador para revisión por pares
+**Estado del artefacto:** Revisado (v1.1)
 
 | Elemento | Contenido |
 |---|---|
@@ -24,7 +24,7 @@
 | 7 | Verificación | Revisar la tarjeta mostrada. | Es EQ-01 «Portátil Atlas 14»: tipo Portátil, marca Lumexa, Disponible. No aparecen EQ-05, EQ-03, EQ-04 ni EQ-02. |
 | 8 | Paso | Cambiar el filtro de disponibilidad a `No disponible` (D-005B). | El listado se actualiza. |
 | 9 | Verificación | Revisar la tarjeta mostrada. | Aparece solo EQ-02 «Portátil Atlas 15», No disponible. |
-| 10 | Paso | Abrir de nuevo la pantalla **Inventario** desde la navegación de la aplicación. | Se carga Inventario sin búsqueda ni filtros. |
+| 10 | Paso | Abrir **Inventario** en una pestaña nueva, desde la dirección base y sin parámetros de búsqueda. | Se carga Inventario sin búsqueda ni filtros. |
 | 11 | Verificación | Revisar la disponibilidad de las 9 tarjetas contra PC-INV-01 (regla 28: la consulta no altera datos). | Están las 9 tarjetas; EQ-02 y EQ-07 siguen «No disponible» y las otras 7, «Disponible». |
 
 **Estado final esperado:** Inventario sin cambios; sin condiciones aplicadas.

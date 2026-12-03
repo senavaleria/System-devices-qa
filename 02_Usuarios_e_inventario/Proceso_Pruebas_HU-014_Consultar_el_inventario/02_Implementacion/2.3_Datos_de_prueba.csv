@@ -19,5 +19,5 @@ D-013B,INV-CON-013,zafiro,,,,Activo,Lector · sin coincidencias,Ninguno · se an
 D-013C,INV-CON-013,monitor,,,,Caído (F1),Lector · error,Ninguno · se anuncia el error
 D-014A,INV-CON-014,atlas,Portátil,Lumexa,Disponible,Activo,Computador 1366 × 768,"Solo EQ-01, legible y usable"
 D-014B,INV-CON-014,atlas,Portátil,Lumexa,Disponible,Activo,Móvil 390 × 844,"Solo EQ-01, legible y usable"
-D-015A,INV-CON-015,monitor (Reintentar),,,,Activo,Respuesta de éxito,"EQ-08 · respuesta con identificador, versión y tiempo"
-D-015B,INV-CON-015,monitor,,,,Responde con error (F2),Respuesta de error,Ninguno · aviso de error con identificador
+D-015A,INV-CON-015,monitor,,,,Responde con error (F2),Respuesta de error,Ninguno · aviso de error con identificador
+D-015B,INV-CON-015,monitor (Reintentar),,,,Activo,Respuesta de éxito,"EQ-08 · respuesta con identificador, versión y tiempo"

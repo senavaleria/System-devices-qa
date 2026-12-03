@@ -6,7 +6,7 @@
 |---|:-:|:-:|:-:|:-:|
 | Valeria Usuga | | | | |
 | Juan David Bastidas | | | | |
-| Yhojan Caro | | | | |
+| Yhojan Caro | 5 | 6 | 30 | 2 (HU-020) |
 | Mariana Suarez | 5 (propuestos) | 3 (propuestas) | 15 (planificadas: 10 HU-023 + 2 HU-021 + 3 margen) | 2 (HU-021) |
 | **Total** | | | | |
 
@@ -14,8 +14,8 @@
 |---|---|:-:|:-:|
 | HU-014 Consultar el inventario | Alta | 14 (diseño) | |
 | HU-015 Registrar dispositivos | Alta | | |
-| HU-016 Editar dispositivos | Alta | | |
-| HU-017 Eliminar dispositivos sin historial | Alta | | |
+| HU-016 Editar dispositivos | Alta | 16 (diseño) | |
+| HU-017 Eliminar dispositivos sin historial | Alta | 12 (diseño) | |
 | HU-023 Consultar el historial de un dispositivo | Alta | 10 (diseño) | Pendiente de confirmación |
 | **Total comprometido** | | | |
 

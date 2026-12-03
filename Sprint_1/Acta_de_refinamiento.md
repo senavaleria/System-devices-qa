@@ -16,14 +16,14 @@
 
 | ID | Pregunta para el PO | Interpretación provisional | CA afectados | Respuesta del PO | Cambio en escenarios |
 |---|---|---|---|---|---|
-| PA-01 | La ficha dice que la búsqueda se hace «cuando la persona deja de escribir». ¿Cuánto tiempo sin escribir cuenta como «dejar de escribir»? | Se comprueba que una escritura continua genera **una sola** consulta al terminar; no se mide un tiempo exacto. | CA-HU-014-04 | Pendiente | — |
-| PA-02 | ¿Qué opciones tiene el filtro de disponibilidad (por ejemplo, disponible / no disponible)? | Se usan dos valores: disponible y no disponible. | CA-HU-014-03 | Pendiente | — |
-| PA-03 | ¿Las opciones del filtro de tipo son los seis tipos admitidos en HU-015 (portátil, tableta, proyector, cámara, enrutador, monitor)? | Sí, se usan esos seis tipos. | CA-HU-014-03 | Pendiente | — |
-| PA-04 | ¿Qué datos debe mostrar cada tarjeta además de la disponibilidad? | Nombre, marca, tipo, serie y disponibilidad. | CA-HU-014-01, CA-HU-014-03 | Pendiente | — |
-| PA-05 | La búsqueda no distingue mayúsculas. ¿Tampoco distingue tildes (por ejemplo «cámara» y «camara»)? | Solo se prueba mayúsculas/minúsculas; las tildes quedan fuera hasta que el PO responda. | CA-HU-014-02 | Pendiente | — |
-| PA-06 | En «Dependencias» la ficha nombra RNF-005, pero en «Condiciones de calidad» aplica RNF-004, RNF-005 y RNF-008. ¿Se prueban los tres? | Sí, se prueban los tres que aparecen en «Condiciones de calidad». | Escenarios de calidad | Pendiente | — |
-| PA-07 | Si el texto de búsqueda queda vacío, ¿se muestran de nuevo todos los equipos que cumplen los filtros? | Fuera de alcance hasta la respuesta; no se diseña caso. | — | Pendiente | — |
-| PA-08 | ¿Qué pasa con las tarjetas que había en pantalla cuando falla la consulta? | Solo se verifica que ninguna tarjeta se presenta como resultado de la búsqueda que falló. | CA-HU-014-06 | Pendiente | — |
+| PA-01 | La ficha dice que la búsqueda se hace «cuando la persona deja de escribir». ¿Cuánto tiempo sin escribir cuenta como «dejar de escribir»? | Se comprueba que una escritura continua genera **una sola** consulta al terminar; no se mide un tiempo exacto. | CA-HU-014-04 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-02 | ¿Qué opciones tiene el filtro de disponibilidad (por ejemplo, disponible / no disponible)? | Se usan dos valores: disponible y no disponible. | CA-HU-014-03 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-03 | ¿Las opciones del filtro de tipo son los seis tipos admitidos en HU-015 (portátil, tableta, proyector, cámara, enrutador, monitor)? | Sí, se usan esos seis tipos. | CA-HU-014-03 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-04 | ¿Qué datos debe mostrar cada tarjeta además de la disponibilidad? | Nombre, marca, tipo, serie y disponibilidad. | CA-HU-014-01, CA-HU-014-03 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-05 | La búsqueda no distingue mayúsculas. ¿Tampoco distingue tildes (por ejemplo «cámara» y «camara»)? | Solo se prueba mayúsculas/minúsculas; las tildes quedan fuera hasta que el PO responda. | CA-HU-014-02 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-06 | En «Dependencias» la ficha nombra RNF-005, pero en «Condiciones de calidad» aplica RNF-004, RNF-005 y RNF-008. ¿Se prueban los tres? | Sí, se prueban los tres que aparecen en «Condiciones de calidad». | Escenarios de calidad | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-07 | Si el texto de búsqueda queda vacío, ¿se muestran de nuevo todos los equipos que cumplen los filtros? | Fuera de alcance hasta la respuesta; no se diseña caso. | — | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-08 | ¿Qué pasa con las tarjetas que había en pantalla cuando falla la consulta? | Solo se verifica que ninguna tarjeta se presenta como resultado de la búsqueda que falló. | CA-HU-014-06 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
 
 ---
 
@@ -37,13 +37,23 @@
 
 | ID | Pregunta para el PO | Interpretación provisional | CA afectados | Respuesta del PO | Cambio en escenarios |
 |---|---|---|---|---|---|
-| PA-01 | | | | | |
+| PA-01 | La ficha no define longitud máxima ni caracteres admitidos para nombre, serie y marca. ¿Cuáles son? | Solo se prueba lo que dice la ficha: obligatorio, no vacío y no compuesto solo por espacios. No se prueban longitudes. | CA-HU-016-05 | Pendiente | — |
+| PA-02 | ¿Guardar un cambio que conserva la serie del mismo equipo es válido? | Sí. La serie solo es duplicada si la usa otro dispositivo (CA-HU-016-03 dice «otro equipo»). | CA-HU-016-03 | Pendiente | — |
+| PA-03 | ¿La comparación de series distingue mayúsculas, minúsculas y espacios al inicio o al final? | Se prueba solo la igualdad exacta. Las variaciones quedan fuera de alcance hasta la respuesta. | CA-HU-016-03 | Pendiente | — |
+| PA-04 | En la web, ¿«actualización vacía» significa que Guardar queda deshabilitado sin cambios, o que se envía y se rechaza con un aviso? | Se acepta cualquiera de las dos, siempre que no se presente como guardado. En el servicio, la solicitud sin campos debe rechazarse con un aviso. | CA-HU-016-04 | Pendiente | — |
+| PA-05 | ¿Qué salidas deben advertir: el menú, el botón Atrás del navegador, recargar o cerrar la pestaña? | Es obligatoria la advertencia al navegar por el menú de la aplicación. Atrás, recargar y cerrar se anotan como observación. | CA-HU-016-06 | Pendiente | — |
+| PA-06 | ¿Se puede editar un equipo que tiene un préstamo activo (por ejemplo, cambiarle la serie)? | La ficha no lo restringe. Queda fuera de alcance de este banco. | — | Pendiente | — |
 
 ## HU-017 Eliminar dispositivos sin historial · Yhojan Caro
 
 | ID | Pregunta para el PO | Interpretación provisional | CA afectados | Respuesta del PO | Cambio en escenarios |
 |---|---|---|---|---|---|
-| PA-01 | | | | | |
+| PA-01 | ¿Qué debe pasar si se elimina un dispositivo inexistente o ya eliminado (por ejemplo, desde otra sesión)? | La ficha no tiene un CA para esto. Queda fuera de alcance; se registra si se observa. | — | Pendiente | — |
+| PA-02 | ¿La opción Eliminar se oculta a soporte y usuario, o se muestra y el servicio rechaza? | Se registra lo que se observe en la interfaz. La prueba decisiva es la solicitud directa al servicio (RNF-002). | CA-HU-017-05 | Pendiente | — |
+| PA-03 | ¿Hay un texto definido para la explicación de la restricción? | No se fija un texto. Basta con que diga que el equipo tiene préstamos o historial asociados. | CA-HU-017-03, CA-HU-017-04 | Pendiente | — |
+| PA-04 | ¿La eliminación es definitiva o se marca el registro como retirado? | Se verifica lo observable: el equipo deja de aparecer en el inventario y no vuelve tras el reinicio. | CA-HU-017-01, RNF-003 | Pendiente | — |
+| PA-05 | ¿Qué control recibe el foco al abrir el diálogo (Cancelar o Confirmar)? | Se acepta cualquier control dentro del diálogo; se recomienda Cancelar. | CA-HU-017-06 | Pendiente | — |
+| PA-06 | ¿Tocar fuera del diálogo lo cierra como cancelación? | La ficha no lo define. Si ocurre, no debe eliminar; se anota como observación. | CA-HU-017-02 | Pendiente | — |
 
 ## HU-023 Consultar el historial de un dispositivo · Mariana Suarez
 

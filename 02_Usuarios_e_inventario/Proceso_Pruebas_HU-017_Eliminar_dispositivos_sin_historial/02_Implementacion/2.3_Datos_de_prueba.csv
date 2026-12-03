@@ -1,2 +1,16 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+id_dato,caso,dispositivo,numero_serie,prestamos_asociados,accion,sesion_canal,particion,resultado_esperado
+D-001,INV-ELI-001,DEV-10,DLL-P24-0010,Ninguno,Confirmar,Administrador · web,Válido,Eliminado
+D-002,INV-ELI-002,DEV-11,CNN-M50-0011,Ninguno,Cancelar,Administrador · web,Cancelación,Conservado
+D-003,INV-ELI-003,DEV-12,TPL-AC6-0012,PRE-01 activo,Confirmar,Administrador · web,Inválido (activo),Rechazado y explicado
+D-004,INV-ELI-004,DEV-13,BNQ-MS5-0013,PRE-02 vencido,Confirmar,Administrador · web,Inválido (vencido),Rechazado y explicado
+D-005,INV-ELI-005,DEV-14,HPP-240-0014,PRE-03 devuelto,Confirmar,Administrador · web,Inválido (historial),Rechazado y explicado
+D-006,INV-ELI-006,DEV-15,LNV-M10-0015,Ninguno,Eliminar,Soporte · servicio,Inválido (rol),Rechazado
+D-007A,INV-ELI-007,DEV-15,LNV-M10-0015,Ninguno,Eliminar,Usuario · servicio,Inválido (rol),Rechazado
+D-007B,INV-ELI-007,DEV-15,LNV-M10-0015,Ninguno,Eliminar,Sin credenciales · servicio,Inválido (sin sesión),Rechazado
+D-007C,INV-ELI-007,DEV-15,LNV-M10-0015,Ninguno,Eliminar,Credencial alterada (V-01) · servicio,Inválido (sesión),Rechazado
+D-008,INV-ELI-008,DEV-11,CNN-M50-0011,Ninguno,"Tab, Shift+Tab, Escape (V-02)",Administrador · teclado,Cancelación,Conservado; foco devuelto
+D-009A,INV-ELI-009,DEV-16,LGE-24M-0016,Ninguno,Confirmar,Administrador · web,Válido,Eliminado y persiste
+D-009B,INV-ELI-009,DEV-14,HPP-240-0014,PRE-03 devuelto,Confirmar,Administrador · web,Inválido (historial),Rechazado y persiste
+D-010,INV-ELI-010,DEV-17,GPR-H11-0017,Ninguno,Confirmar,Administrador · móvil,Válido,Eliminado
+D-011A,INV-ELI-011,DEV-18,OPT-HD1-0018,Ninguno,Confirmar,Administrador · web + Red,Válido,Eliminado; respuesta con identificador
+D-011B,INV-ELI-011,DEV-12,TPL-AC6-0012,PRE-01 activo,Confirmar,Administrador · web + Red,Inválido (activo),Rechazado; respuesta con identificador

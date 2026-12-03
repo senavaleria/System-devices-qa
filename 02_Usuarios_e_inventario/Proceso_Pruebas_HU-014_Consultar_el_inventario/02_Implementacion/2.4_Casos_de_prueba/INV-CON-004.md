@@ -2,7 +2,7 @@
 
 [Índice de casos](00_Indice_de_casos.md) · [Matriz de trazabilidad](../2.2_Matriz_de_trazabilidad.md) · [Script asociado](../2.5_Scripts_de_prueba/SCR-INV-CON-004.md)
 
-**Estado del artefacto:** Borrador para revisión por pares · **Estado de ejecución:** No ejecutado
+**Estado del artefacto:** Revisado (v1.1) · **Estado de ejecución:** No ejecutado
 
 | Elemento | Contenido |
 |---|---|
