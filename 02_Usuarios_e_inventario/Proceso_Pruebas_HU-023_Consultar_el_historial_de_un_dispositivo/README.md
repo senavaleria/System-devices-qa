@@ -6,7 +6,7 @@
 |---|---|
 | Proyecto | Device Systems |
 | Historia | HU-023 Consultar el historial de un dispositivo · RF-023 |
-| Versión del banco | 1.0 |
+| Versión del banco | 1.1 propuesta · pendiente de validación formal |
 | Versión del producto | Pendiente de confirmar |
 | Responsable de elaboración | Mariana Suárez |
 | Responsable de revisión | Pendiente de asignación (Grupo 3) |
@@ -21,6 +21,7 @@ Proceso_Pruebas_HU-023_Consultar_el_historial_de_un_dispositivo/
 ├── README.md
 ├── 00_Flujo_metodologico.md
 ├── 00_Nomenclatura.md
+├── Auditoria_tecnica_issue_24.md
 ├── 01_Preparacion/
 │   ├── 1.1_Analisis_de_la_HU.md
 │   ├── 1.2_Criterios_de_aceptacion.md
@@ -57,3 +58,7 @@ Proceso_Pruebas_HU-023_Consultar_el_historial_de_un_dispositivo/
 ## Estado de los artefactos
 
 Borrador → Revisado (tras 2.7) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
+
+## Revisión 1.1 propuesta
+
+La [auditoría técnica de la issue #24](Auditoria_tecnica_issue_24.md) registra siete ajustes de independencia, restauración, integridad, adaptación, fechas y preparación de las fases 3 y 4. El banco continúa **Borrador**, pendiente de validación formal, y **No ejecutado**.
