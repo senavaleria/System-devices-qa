@@ -10,11 +10,11 @@ El proceso se organiza en **cuatro fases**. Cada fase recibe insumos, realiza ac
 ```text
 HU-023 / RF-023
    ↓ 5 criterios de aceptación + 3 condiciones de calidad
-Escenarios ESC-INV-HIS-001 … 009
+Escenarios ESC-INV-HIS-001 … 007
    ↓
-Casos INV-HIS-001 … 009 → qué se comprueba
+Casos INV-HIS-001 … 007 → qué se comprueba
    ↓
-Scripts SCR-INV-HIS-001 … 009 → cómo se comprueba
+Scripts SCR-INV-HIS-001 … 007 → cómo se comprueba
    ↓
 Ejecución → resultado real → incidencia → reprueba → informe → mejora
 ```
@@ -52,7 +52,7 @@ Ejecución → resultado real → incidencia → reprueba → informe → mejora
 
 El banco de pruebas se encuentra en estado **Borrador**.
 
-Se proponen inicialmente nueve escenarios de prueba, sujetos a validación durante la fase de preparación.
+La fase de preparación define siete escenarios de prueba, pendientes de aprobación en el refinamiento. La propuesta inicial de nueve se depuró para evitar recorridos redundantes.
 
 El alcance de la entrega actual corresponde al diseño y documentación de las pruebas. Las fases de ejecución y evaluación de resultados quedan pendientes.
 
