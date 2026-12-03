@@ -23,7 +23,8 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 | 6 | Verificación | Revisar la respuesta. | El servicio rechaza la operación. |
 | 7 | Paso | Enviar D-007C con la credencial alterada. | El servicio responde. |
 | 8 | Verificación | Revisar la respuesta. | El servicio rechaza la operación. |
-| 9 | Verificación | Recargar Inventario y buscar `LNV-M10-0015`. | DEV-15 sigue en el inventario. |
+| 9 | Paso | Recargar Inventario. | Se muestra el inventario. |
+| 10 | Verificación | Buscar `LNV-M10-0015`. | DEV-15 sigue en el inventario. |
 
 **Estado final esperado:** DEV-15 sin cambios.
 

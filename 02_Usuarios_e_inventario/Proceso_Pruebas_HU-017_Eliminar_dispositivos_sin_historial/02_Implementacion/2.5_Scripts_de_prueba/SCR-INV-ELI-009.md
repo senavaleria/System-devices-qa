@@ -15,12 +15,17 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 
 | N.º | Tipo (Paso / Verificación) | Paso o punto de verificación | Resultado esperado |
 |--:|---|---|---|
-| 1 | Paso | Eliminar DEV-16 confirmando en el diálogo (D-009A). | Se informa la eliminación. |
-| 2 | Paso | Intentar eliminar DEV-14 confirmando en el diálogo (D-009B). | Se explica que tiene préstamos asociados. |
-| 3 | Paso | Pedir al responsable del ambiente que reinicie el servicio y esperar a que vuelva a responder. | El servicio responde de nuevo. |
-| 4 | Paso | Recargar Inventario. | Se muestra el inventario. |
-| 5 | Verificación | Buscar `LGE-24M-0016`. | No aparece ningún dispositivo. |
-| 6 | Verificación | Buscar `HPP-240-0014` y abrir su historial. | DEV-14 sigue en el inventario y PRE-03 aparece como devuelto. |
+| 1 | Paso | Seleccionar Eliminar en la tarjeta de DEV-16 (D-009A). | Se abre el diálogo de confirmación. |
+| 2 | Paso | Seleccionar Confirmar. | Se informa la eliminación. |
+| 3 | Paso | Seleccionar Eliminar en la tarjeta de DEV-14 (D-009B). | Se abre el diálogo de confirmación. |
+| 4 | Paso | Seleccionar Confirmar. | El diálogo se cierra y aparece un mensaje de la aplicación. |
+| 5 | Verificación | Revisar el mensaje de la aplicación. | Se informa que no se puede eliminar porque el equipo tiene historial de préstamos. |
+| 6 | Paso | Pedir al responsable del ambiente que reinicie el servicio y esperar a que vuelva a responder. | El servicio responde de nuevo. |
+| 7 | Paso | Recargar Inventario. | Se muestra el inventario. |
+| 8 | Verificación | Buscar `LGE-24M-0016`. | No aparece ningún dispositivo. |
+| 9 | Verificación | Buscar `HPP-240-0014`. | DEV-14 sigue en el inventario. |
+| 10 | Paso | Abrir el historial de DEV-14. | Se muestra el historial del dispositivo. |
+| 11 | Verificación | Revisar el préstamo PRE-03. | PRE-03 sigue en el historial con estado devuelto. |
 
 **Estado final esperado:** DEV-16 eliminado; DEV-14 y PRE-03 sin cambios.
 
