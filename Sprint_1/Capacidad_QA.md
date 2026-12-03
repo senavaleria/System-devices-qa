@@ -7,7 +7,7 @@
 | Valeria Usuga | | | | |
 | Juan David Bastidas | | | | |
 | Yhojan Caro | | | | |
-| Mariana Suarez | | | | |
+| Mariana Suarez | 5 (propuestos) | 3 (propuestas) | 15 (planificadas: 10 HU-023 + 2 HU-021 + 3 margen) | 2 (HU-021) |
 | **Total** | | | | |
 
 | HU candidata | Prioridad | Horas de QA estimadas | ¿Entra? |
@@ -16,7 +16,7 @@
 | HU-015 Registrar dispositivos | Alta | | |
 | HU-016 Editar dispositivos | Alta | | |
 | HU-017 Eliminar dispositivos sin historial | Alta | | |
-| HU-023 Consultar el historial de un dispositivo | Alta | | |
+| HU-023 Consultar el historial de un dispositivo | Alta | 10 (diseño) | Pendiente de confirmación |
 | **Total comprometido** | | | |
 
 > Regla de carga: si el total comprometido supera la capacidad, las HU restantes quedan en el backlog para otra iteración.

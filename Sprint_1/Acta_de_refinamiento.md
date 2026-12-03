@@ -49,7 +49,14 @@
 
 | ID | Pregunta para el PO | Interpretación provisional | CA afectados | Respuesta del PO | Cambio en escenarios |
 |---|---|---|---|---|---|
-| PA-01 | | | | | |
+| PA-01 | ¿Qué campos de cada asignación actual o anterior deben mostrarse y cuáles de ellos son públicos para visitantes? | Se comprobará únicamente que cada registro ficticio esperado pueda distinguirse y que pertenezca al equipo elegido; no se exigirán campos ni textos literales no definidos. | CA-HU-023-01, CA-HU-023-02 · RNF-005 | Pendiente | — |
+| PA-02 | ¿Desde cuáles pantallas relacionadas, además del inventario, debe poder abrirse el historial y qué control inicia la consulta? | Se diseñará el acceso desde el inventario y se dejarán las demás rutas pendientes; no se supondrán nombres de controles. | CA-HU-023-01 | Pendiente | — |
+| PA-03 | ¿Las asignaciones deben tener un orden o agrupación específica para diferenciar las actuales de las anteriores? | Se verificará la presencia y pertenencia de los registros esperados, sin exigir un orden o agrupación no especificados. | CA-HU-023-01, CA-HU-023-02 | Pendiente | — |
+| PA-04 | ¿Cómo debe comunicarse el historial vacío? | Solo se comprobará que el estado vacío sea comprensible y distinto de un error, sin exigir un mensaje literal. | CA-HU-023-03 | Pendiente | — |
+| PA-05 | ¿Cómo debe comunicarse el fallo y debe ofrecerse alguna acción posterior, como reintentar? | Solo se comprobará que se informe el error y que no se presenten préstamos inventados ni un historial vacío; no se exigirá texto literal ni una acción de reintento. | CA-HU-023-04 | Pendiente | — |
+| PA-06 | Para RNF-003, ¿cuál es la fuente de referencia que se usará para comprobar la coherencia entre el historial, las asignaciones y el registro del dispositivo? | Se usará un conjunto controlado de datos ficticios y se compararán historial, préstamos y disponibilidad antes y después de consultar, sin asumir acceso a una base de datos. | CA-HU-023-02, CA-HU-023-05 · RNF-003 | Pendiente | — |
+| PA-07 | Para RNF-007, ¿la hora local corresponde a la zona configurada en el dispositivo de la persona usuaria y qué formato de fecha en español se espera? | Se usará la zona local configurada en el navegador y se comprobará el idioma español y la conservación del instante, sin imponer un formato literal. | RNF-007 | Pendiente | — |
+| PA-08 | ¿Qué mecanismo autorizado estará disponible en el ambiente de pruebas para simular el fallo del servicio de historial? | El escenario se conserva diseñado, pero no se supondrán URL, códigos, respuestas ni herramientas; su ejecución quedará condicionada a que se defina un mecanismo seguro. | CA-HU-023-04 | Pendiente | — |
 
 ---
 
@@ -61,7 +68,7 @@
 | HU-015 | | | |
 | HU-016 | | | |
 | HU-017 | | | |
-| HU-023 | | | |
+| HU-023 | 7 (propuesta pendiente de validación) | — | — |
 
 ## Acuerdos y pendientes
 
