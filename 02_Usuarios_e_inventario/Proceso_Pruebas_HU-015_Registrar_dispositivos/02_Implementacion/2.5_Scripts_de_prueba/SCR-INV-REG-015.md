@@ -22,10 +22,10 @@
 | 8 | Paso | Escribir NubiaQA en marca. | NubiaQA figura en el control. |
 | 9 | Paso | Intentar guardar una vez. | Se acepta el alta. |
 | 10 | Verificación | Volver a consultar el inventario sin filtros desde el contexto de control. | Dos registros. QA15000 conserva su referencia y sus datos. Un único equipo nuevo con Aula 015 · QA15015 · Portátil · NubiaQA · Disponible. |
-| 11 | Verificación | Anotar la referencia del nuevo equipo y el total de préstamos. | Referencia asociada a QA15015. Cero préstamos. |
+| 11 | Verificación | Registrar el estado posterior al alta para compararlo tras el reinicio. | Referencia de QA15015, campos, disponibilidad de ambos equipos y cero préstamos. |
 | 12 | Paso | Solicitar a desarrollo el reinicio exclusivo del servicio de QA. | Reinicio confirmado. Se conserva el almacenamiento sin restaurar B0 ni repetir el alta. |
-| 13 | Verificación | Abrir una nueva consulta de control tras la recuperación del servicio. | Respuesta actual del servicio, sin reutilizar la pantalla anterior. QA15015 conserva su referencia. |
-| 14 | Verificación | Volver a consultar el inventario sin filtros desde el contexto de control. | Dos registros. QA15000 conserva su referencia y sus datos. Un único equipo nuevo con Aula 015 · QA15015 · Portátil · NubiaQA · Disponible. |
+| 13 | Verificación | Realizar una consulta nueva al servicio de QA cuando vuelva a estar disponible. | Se observa una respuesta posterior al reinicio. Si se muestra una vista anterior o en caché, registrar que falta evidencia de persistencia. |
+| 14 | Verificación | Comparar el inventario de la respuesta nueva con el estado registrado en el paso 11. | Se conservan las referencias, los datos y la disponibilidad de los dos equipos. QA15015 aparece una sola vez. |
 | 15 | Verificación | Consultar el total de préstamos en la instancia de QA. | Cero préstamos. |
 
 **Estado final previsto.** Dos equipos disponibles, una sola coincidencia exacta de QA15015 y cero préstamos. QA15000 conserva su ficha.

@@ -8,7 +8,7 @@
 | --- | --- |
 | Identificador | INV-REG-017 |
 | Nombre y acción | Reconocer el error de nombre sin depender del color |
-| Objetivo | Comprobar el rechazo sin altas parciales, sustituciones ni cambios en los préstamos. |
+| Objetivo | Comprobar que, al intentar guardar solo con el teclado y con el nombre vacío, el aviso identifica el campo Nombre en texto y el lector de pantalla lo comunica. El inventario y el total de préstamos conservan B0. |
 | Orden de ejecución | 17 |
 | Requerimiento asociado | RF-015 · HU-015 · CA-HU-015-05 · RNF-003 · RNF-004 |
 | Escenario | ESC-INV-REG-017 · Calidad |

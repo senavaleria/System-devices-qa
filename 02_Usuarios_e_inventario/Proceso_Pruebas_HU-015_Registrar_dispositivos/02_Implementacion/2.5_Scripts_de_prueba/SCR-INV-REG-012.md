@@ -16,10 +16,10 @@
 | 2 | Verificación | Anotar el inventario completo y el total de préstamos. | Solo Sala base, monitor FaroQA disponible, serie QA15000. Conservar referencia interna. Cero préstamos. |
 | 3 | Verificación | Confirmar el contexto del intento. | U15 con el rol descrito en 2.3. |
 | 4 | Paso | Abrir Inventario como U15. | Inventario accesible con el perfil sin permiso. |
-| 5 | Verificación | Localizar la acción de registro. | Si no se ofrece o está deshabilitada, documentarlo y pasar a la consulta de control. |
-| 6 | Paso | Si la acción está habilitada, intentar abrir el formulario. | Si el acceso se deniega, documentarlo y pasar a la consulta de control. |
-| 7 | Paso | Si el formulario se muestra, completarlo con D-012. | Datos válidos preparados. |
-| 8 | Paso | Si permite el envío, intentar guardar una vez. | Se deniega el alta. No aparece confirmación de éxito. |
+| 5 | Verificación | Localizar la acción de registro. | Si no se ofrece o está deshabilitada, registrar qué ocurrió y continuar en el paso 9. |
+| 6 | Paso | Si la acción está habilitada, intentar abrir el formulario. | Si el acceso se deniega, registrar cómo se indicó y continuar en el paso 9. |
+| 7 | Paso | Si el formulario se muestra, completarlo con D-012. | Datos válidos preparados. Si guardar está deshabilitado, registrarlo y continuar en el paso 9. |
+| 8 | Paso | Si permite el envío, intentar guardar una vez. | Se deniega el alta. No aparece confirmación de éxito. Continuar en el paso 9. |
 | 9 | Verificación | Volver a consultar el inventario sin filtros desde el contexto de control. | Se conserva solo QA15000 con la misma referencia, nombre, tipo, marca y disponibilidad de B0. |
 | 10 | Verificación | Consultar el total de préstamos en la instancia de QA. | Cero préstamos. |
 
