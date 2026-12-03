@@ -17,7 +17,7 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 |--:|---|---|---|
 | 1 | Paso | Abrir Inventario y anotar el total de dispositivos. | Se muestra DEV-10 en el inventario. |
 | 2 | Paso | Seleccionar Eliminar en la tarjeta de DEV-10. | Se abre el diálogo de confirmación. |
-| 3 | Verificación | Revisar el diálogo. | Identifica a DEV-10 y ofrece Confirmar y Cancelar. |
+| 3 | Verificación | Revisar el diálogo. | Muestra el nombre «Monitor Dell P2422H» y ofrece Confirmar y Cancelar. |
 | 4 | Paso | Seleccionar Confirmar. | La aplicación informa que el dispositivo se eliminó. |
 | 5 | Paso | Recargar Inventario. | Se muestra el inventario actualizado. |
 | 6 | Verificación | Buscar la serie `DLL-P24-0010`. | No aparece ningún dispositivo. |
