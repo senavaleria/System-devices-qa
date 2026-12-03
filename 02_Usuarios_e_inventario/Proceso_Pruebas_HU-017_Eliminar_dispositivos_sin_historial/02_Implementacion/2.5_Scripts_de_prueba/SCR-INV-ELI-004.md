@@ -17,7 +17,7 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 |--:|---|---|---|
 | 1 | Paso | Abrir Inventario y anotar el total de dispositivos. | Se muestra DEV-13 como no disponible (prestado). |
 | 2 | Paso | Seleccionar Eliminar en la tarjeta de DEV-13. | Se abre el diálogo de confirmación. |
-| 3 | Paso | Seleccionar Confirmar. | El sistema procesa la solicitud. |
+| 3 | Paso | Seleccionar Confirmar. | El diálogo se cierra y aparece un mensaje de la aplicación. |
 | 4 | Verificación | Revisar el mensaje de la aplicación. | Se informa que no se puede eliminar porque el equipo tiene préstamos asociados; no se informa una eliminación. |
 | 5 | Paso | Recargar Inventario. | Se muestra el inventario. |
 | 6 | Verificación | Buscar la serie `BNQ-MS5-0013` y contar los dispositivos. | DEV-13 sigue en el inventario y el total es igual al del paso 1. |
