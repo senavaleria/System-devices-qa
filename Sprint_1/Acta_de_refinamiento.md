@@ -16,14 +16,14 @@
 
 | ID | Pregunta para el PO | Interpretación provisional | CA afectados | Respuesta del PO | Cambio en escenarios |
 |---|---|---|---|---|---|
-| PA-01 | La ficha dice que la búsqueda se hace «cuando la persona deja de escribir». ¿Cuánto tiempo sin escribir cuenta como «dejar de escribir»? | Se comprueba que una escritura continua genera **una sola** consulta al terminar; no se mide un tiempo exacto. | CA-HU-014-04 | Pendiente | — |
-| PA-02 | ¿Qué opciones tiene el filtro de disponibilidad (por ejemplo, disponible / no disponible)? | Se usan dos valores: disponible y no disponible. | CA-HU-014-03 | Pendiente | — |
-| PA-03 | ¿Las opciones del filtro de tipo son los seis tipos admitidos en HU-015 (portátil, tableta, proyector, cámara, enrutador, monitor)? | Sí, se usan esos seis tipos. | CA-HU-014-03 | Pendiente | — |
-| PA-04 | ¿Qué datos debe mostrar cada tarjeta además de la disponibilidad? | Nombre, marca, tipo, serie y disponibilidad. | CA-HU-014-01, CA-HU-014-03 | Pendiente | — |
-| PA-05 | La búsqueda no distingue mayúsculas. ¿Tampoco distingue tildes (por ejemplo «cámara» y «camara»)? | Solo se prueba mayúsculas/minúsculas; las tildes quedan fuera hasta que el PO responda. | CA-HU-014-02 | Pendiente | — |
-| PA-06 | En «Dependencias» la ficha nombra RNF-005, pero en «Condiciones de calidad» aplica RNF-004, RNF-005 y RNF-008. ¿Se prueban los tres? | Sí, se prueban los tres que aparecen en «Condiciones de calidad». | Escenarios de calidad | Pendiente | — |
-| PA-07 | Si el texto de búsqueda queda vacío, ¿se muestran de nuevo todos los equipos que cumplen los filtros? | Fuera de alcance hasta la respuesta; no se diseña caso. | — | Pendiente | — |
-| PA-08 | ¿Qué pasa con las tarjetas que había en pantalla cuando falla la consulta? | Solo se verifica que ninguna tarjeta se presenta como resultado de la búsqueda que falló. | CA-HU-014-06 | Pendiente | — |
+| PA-01 | La ficha dice que la búsqueda se hace «cuando la persona deja de escribir». ¿Cuánto tiempo sin escribir cuenta como «dejar de escribir»? | Se comprueba que una escritura continua genera **una sola** consulta al terminar; no se mide un tiempo exacto. | CA-HU-014-04 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-02 | ¿Qué opciones tiene el filtro de disponibilidad (por ejemplo, disponible / no disponible)? | Se usan dos valores: disponible y no disponible. | CA-HU-014-03 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-03 | ¿Las opciones del filtro de tipo son los seis tipos admitidos en HU-015 (portátil, tableta, proyector, cámara, enrutador, monitor)? | Sí, se usan esos seis tipos. | CA-HU-014-03 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-04 | ¿Qué datos debe mostrar cada tarjeta además de la disponibilidad? | Nombre, marca, tipo, serie y disponibilidad. | CA-HU-014-01, CA-HU-014-03 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-05 | La búsqueda no distingue mayúsculas. ¿Tampoco distingue tildes (por ejemplo «cámara» y «camara»)? | Solo se prueba mayúsculas/minúsculas; las tildes quedan fuera hasta que el PO responda. | CA-HU-014-02 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-06 | En «Dependencias» la ficha nombra RNF-005, pero en «Condiciones de calidad» aplica RNF-004, RNF-005 y RNF-008. ¿Se prueban los tres? | Sí, se prueban los tres que aparecen en «Condiciones de calidad». | Escenarios de calidad | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-07 | Si el texto de búsqueda queda vacío, ¿se muestran de nuevo todos los equipos que cumplen los filtros? | Fuera de alcance hasta la respuesta; no se diseña caso. | — | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
+| PA-08 | ¿Qué pasa con las tarjetas que había en pantalla cuando falla la consulta? | Solo se verifica que ninguna tarjeta se presenta como resultado de la búsqueda que falló. | CA-HU-014-06 | Sin respuesta al 03/12/2026; se mantiene la interpretación provisional | — |
 
 ---
 

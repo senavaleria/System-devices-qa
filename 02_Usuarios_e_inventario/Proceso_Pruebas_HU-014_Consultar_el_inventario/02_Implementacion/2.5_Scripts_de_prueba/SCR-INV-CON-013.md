@@ -2,7 +2,7 @@
 
 [Índice de casos](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso asociado](../2.4_Casos_de_prueba/INV-CON-013.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
 
-**Estado del artefacto:** Borrador para revisión por pares
+**Estado del artefacto:** Revisado (v1.1)
 
 | Elemento | Contenido |
 |---|---|

@@ -6,7 +6,7 @@
 | Escenarios previstos | 15 (1 básico · 9 alternos · 1 excepción · 4 de calidad) |
 | CA cubiertos | 7 de 7 (CA-HU-014-01 a CA-HU-014-07) |
 | RNF cubiertos | RNF-004, RNF-005, RNF-008 |
-| Puntos de historia | ___ (se acuerdan en equipo con Planning Poker) |
+| Puntos de historia | No se estimó en puntos: el equipo estimó en horas |
 
 ## Desglose de horas
 
