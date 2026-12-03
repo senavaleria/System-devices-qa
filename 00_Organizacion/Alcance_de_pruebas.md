@@ -1,8 +1,8 @@
 # Alcance de las pruebas · Grupo 4
 
-> **BORRADOR – pendiente de validación del equipo.**
+> **Versión 1.0 · acordada por el Grupo 4 · 03/12/2026.**
 
-## Objetivo de diseño (propuesta)
+## Objetivo de diseño
 
 Diseñar, para cada HU del Grupo 4, un banco de pruebas trazable (CA → escenario → caso → dato → script) que otra persona pueda seguir sin ayuda del autor.
 

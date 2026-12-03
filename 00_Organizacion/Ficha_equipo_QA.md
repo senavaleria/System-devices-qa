@@ -9,7 +9,7 @@
 | Product Owner de referencia | Instructor Carlos Navia |
 | Líder de pruebas | Valeria Usuga (según la asignación de grupos) |
 | Scrum Master | Mariana Suarez |
-| Duración del Sprint | ___ (por acordar en equipo) |
+| Duración del Sprint | 1 semana · Sprint 1 del 27 de noviembre al 3 de diciembre de 2026 |
 | Grupo que revisa nuestras HU | Grupo 3 |
 | Grupo cuyas HU revisamos | Grupo 5 · Operación de préstamos y errores |
 
@@ -33,7 +33,7 @@
 | Yhojan Caro | HU-016 · HU-017 | `qa/hu-016` · `qa/hu-017` | 2 |
 | Mariana Suarez | HU-023 | `qa/hu-023` | 1 |
 
-## Revisión de las HU del Grupo 5 (propuesta)
+## Revisión de las HU del Grupo 5
 
 Cada integrante revisa al menos una HU del Grupo 5. Nadie revisa una HU de la que es autor.
 

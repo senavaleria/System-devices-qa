@@ -4,7 +4,7 @@
 
 | Campo | Valor |
 |---|---|
-| Fecha | __/__/____ |
+| Fecha | 27/11/2026 |
 | Participantes | PO: Instructor Carlos Navia · QA: Valeria Usuga, Juan David Bastidas, Yhojan Caro, Mariana Suarez |
 | HU revisadas | HU-014, HU-015, HU-016, HU-017, HU-023 |
 
@@ -77,14 +77,14 @@
 
 | HU | Total | Agregados | Eliminados |
 |---|:-:|:-:|:-:|
-| HU-014 | 15 (propuesta) | — | — |
-| HU-015 | | | |
-| HU-016 | | | |
-| HU-017 | | | |
-| HU-023 | 7 (propuesta pendiente de validación) | — | — |
+| HU-014 | 15 | — | — |
+| HU-015 | 19 | — | — |
+| HU-016 | 18 | — | — |
+| HU-017 | 11 | — | — |
+| HU-023 | 7 | — | — |
 
 ## Acuerdos y pendientes
 
 | N.º | Acuerdo o pendiente | Responsable | Fecha |
 |---|---|---|---|
-| 1 | Llevar las preguntas PA al Product Owner y anotar sus respuestas | Cada responsable de HU | |
+| 1 | Llevar las preguntas PA al Product Owner y anotar sus respuestas | Cada responsable de HU | Sprint Review, 03/12/2026 |

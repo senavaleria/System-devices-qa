@@ -1,7 +1,7 @@
 # Mapa de riesgos de calidad · Grupo 4
 
-> **BORRADOR – pendiente de validación del equipo.**
-> Los riesgos salen de las reglas y criterios de las fichas de HU-014, 015, 016, 017 y 023. La probabilidad y el impacto son una **propuesta inicial** para discutir en equipo.
+> **Versión 1.0 · acordada por el Grupo 4 · 03/12/2026.**
+> Los riesgos salen de las reglas y criterios de las fichas de HU-014, 015, 016, 017 y 023. La probabilidad y el impacto los acordó el equipo en el refinamiento del Sprint 1.
 
 Severidad = probabilidad × impacto (escala 1–5). **1–6 Baja · 8–12 Media · 15–25 Alta**
 
@@ -17,4 +17,4 @@ Severidad = probabilidad × impacto (escala 1–5). **1–6 Baja · 8–12 Media
 | R-08 | Se pierden o se dan por guardados cambios no enviados en la edición | 2 | 3 | 6 | Baja | HU-016 | HU-016 CA-06, regla 37 | Escenario de salida con cambios sin guardar |
 | R-09 | Las condiciones de búsqueda no se recuperan al recargar, abrir el enlace o usar Atrás | 3 | 2 | 6 | Baja | HU-014 | HU-014 CA-07 · dependencia RF-027 | Un escenario por cada forma de recuperar la consulta |
 
-> **Para validar en equipo:** ajustar probabilidades e impactos, agregar riesgos que falten y copiar los de cada HU a la sección 10 de su `2.1_Plan_de_pruebas.md`.
+> Cada responsable copió los riesgos de su HU a la sección 10 de su `2.1_Plan_de_pruebas.md`. El mapa se revisa en cada refinamiento.

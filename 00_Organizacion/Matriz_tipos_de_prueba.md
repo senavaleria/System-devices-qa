@@ -1,6 +1,6 @@
 # Matriz de tipos de prueba · Módulo 02 · Inventario e historial de dispositivos
 
-> **BORRADOR – pendiente de validación del equipo.**
+> **Versión 1.0 · acordada por el Grupo 4 · 03/12/2026.**
 > Basado en las fichas de las 5 HU y en las condiciones de calidad (RNF) que cada ficha declara.
 
 ## Tipo de acceso por HU
