@@ -17,7 +17,7 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 |--:|---|---|---|
 | 1 | Paso | Abrir Editar de DEV-08. | Se abre el formulario. |
 | 2 | Verificación | Enfocar cada campo con Tab y escuchar el lector. | Anuncia «Nombre», «Número de serie», «Tipo» y «Marca». |
-| 3 | Paso | Borrar el Número de serie (D-016A) y activar Guardar. | El formulario se procesa. |
+| 3 | Paso | Borrar el Número de serie (D-016A) y activar Guardar. | El formulario sigue abierto. |
 | 4 | Verificación | Escuchar el lector. | Anuncia el error del campo Número de serie. |
 | 5 | Paso | Intentar ir a Inventario desde el menú. | Aparece la advertencia. |
 | 6 | Verificación | Escuchar el lector. | Anuncia la advertencia de cambios sin guardar y sus opciones. |
