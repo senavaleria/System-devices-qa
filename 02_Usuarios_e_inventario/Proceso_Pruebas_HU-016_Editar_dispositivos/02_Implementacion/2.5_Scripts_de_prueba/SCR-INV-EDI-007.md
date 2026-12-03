@@ -16,7 +16,7 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 | N.º | Tipo (Paso / Verificación) | Paso o punto de verificación | Resultado esperado |
 |--:|---|---|---|
 | 1 | Paso | Seleccionar Editar en la tarjeta de DEV-05. | Se abre el formulario con los datos de DEV-05. |
-| 2 | Paso | Seleccionar Guardar sin modificar ningún campo (D-007A). | El formulario se procesa o el botón Guardar no está disponible. |
+| 2 | Paso | Seleccionar Guardar sin modificar ningún campo (D-007A). | El formulario sigue abierto o el botón Guardar no está disponible. |
 | 3 | Verificación | Revisar el mensaje de la aplicación. | No se informa un guardado exitoso; si hay aviso, indica que no hay cambios. |
 | 4 | Paso | En Postman, enviar la solicitud de actualización de DEV-05 sin campos (D-007B). | El servicio responde. |
 | 5 | Verificación | Revisar la respuesta. | El servicio rechaza la solicitud e informa el problema. |

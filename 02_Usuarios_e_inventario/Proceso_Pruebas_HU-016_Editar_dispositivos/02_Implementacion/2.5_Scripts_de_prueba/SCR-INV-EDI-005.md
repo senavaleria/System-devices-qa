@@ -17,7 +17,7 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 |--:|---|---|---|
 | 1 | Paso | Seleccionar Editar en la tarjeta de DEV-04. | Se abre el formulario con la serie `SNY-ZVE-0004`. |
 | 2 | Paso | Reemplazar el Nombre por el valor de D-005. | El campo muestra «Cámara Sony ZV-E10 kit». |
-| 3 | Paso | Seleccionar Guardar. | El formulario se procesa. |
+| 3 | Paso | Seleccionar Guardar. | Se informa el guardado. |
 | 4 | Verificación | Revisar el campo Número de serie. | No muestra error de serie duplicada. |
 | 5 | Paso | Recargar Inventario. | Se muestra el inventario. |
 | 6 | Verificación | Revisar la tarjeta de DEV-04. | Nombre «Cámara Sony ZV-E10 kit» y serie `SNY-ZVE-0004`. |

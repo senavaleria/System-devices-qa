@@ -17,7 +17,7 @@ Un paso = una acción. Cada verificación tiene un resultado esperado observable
 |--:|---|---|---|
 | 1 | Paso | En la pantalla móvil, abrir Inventario y seleccionar Editar en DEV-07. | Se abre el formulario. |
 | 2 | Verificación | Revisar el formulario. | Los cuatro campos y los botones se ven completos, sin texto cortado ni desplazamiento horizontal. |
-| 3 | Paso | Escribir D-017A en Número de serie y seleccionar Guardar. | El formulario se procesa. |
+| 3 | Paso | Escribir D-017A en Número de serie y seleccionar Guardar. | El formulario sigue abierto. |
 | 4 | Verificación | Revisar el error. | El error se ve completo junto al campo de serie. |
 | 5 | Paso | Restablecer la serie `ACR-AS5-0007`, escribir D-017B en Marca y seleccionar Guardar. | Se informa el guardado. |
 | 6 | Verificación | Revisar DEV-07 en Inventario. | Marca «Acer Inc.» y serie `ACR-AS5-0007`. |
