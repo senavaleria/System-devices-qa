@@ -33,7 +33,7 @@ Ejecución → resultado real → incidencia → reprueba → informe → mejora
 | Paso | Pregunta de control | ¿Cumple? | Acción si no cumple |
 |---|---|:-:|---|
 | Preparación → Implementación | ¿Cada criterio tiene condiciones observables y las dudas están resueltas o registradas? | ☐ | Completar el análisis y registrar las preguntas al PO. |
-| Implementación → Ejecución | ¿Cada escenario tiene caso, script y datos, y la revisión por pares está cerrada? | ☐ | Completar los artefactos faltantes y atender las observaciones del revisor. |
+| Implementación → Ejecución | ¿Cada escenario tiene caso, script y datos, y la revisión por pares está cerrada? | ☑ | Revisión cerrada el 03/12/2026 por Ismael Mira Correa; cinco sugerencias no bloqueantes quedaron aplazadas como mejoras futuras. |
 | Ejecución → Evaluación | ¿Todos los casos tienen un estado (Pasó, Falló, Bloqueado, No ejecutado)? | ☐ | Completar el registro de ejecución. |
 | Evaluación → Cierre | ¿Las incidencias que impiden cumplir un criterio están verificadas y cerradas? | ☐ | Gestionar las incidencias y realizar las repruebas correspondientes. |
 
@@ -50,10 +50,10 @@ Ejecución → resultado real → incidencia → reprueba → informe → mejora
 
 ## Estado actual
 
-El banco de pruebas se encuentra en estado **Borrador**.
+El banco de pruebas versión **1.1** se encuentra en estado **Revisado** por Ismael Mira Correa el **03/12/2026**. La revisión por pares concluyó **Aprobado con cinco sugerencias no bloqueantes**, aplazadas como mejoras futuras. No se registra aprobación del PO.
 
 La fase de preparación define siete escenarios de prueba, pendientes de aprobación en el refinamiento. La propuesta inicial de nueve se depuró para evitar recorridos redundantes.
 
-La propuesta de versión **1.1** incorpora los siete ajustes documentados en la [auditoría técnica de la issue #24](Auditoria_tecnica_issue_24.md). Las fases 3 y 4 quedaron preparadas con información de diseño, pero la ejecución, las evidencias, las incidencias y la evaluación de resultados continúan pendientes.
+La versión **1.1** incorpora los siete ajustes documentados en la [auditoría técnica de la issue #24](Auditoria_tecnica_issue_24.md), conservada como documento independiente. Las fases 3 y 4 quedaron preparadas con información de diseño, pero la ejecución, las evidencias, las incidencias y la evaluación de resultados continúan pendientes.
 
 **Estado de ejecución: No ejecutado.**
